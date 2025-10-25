@@ -1,0 +1,58 @@
+
+:root{
+  --card-radius: 1rem;
+}
+.card{
+  border-radius: var(--card-radius);
+}
+.table thead th{
+  white-space: nowrap;
+}
+.form-card{
+  max-width: 920px;
+}
+.badge-cap{
+  font-variant-numeric: tabular-nums;
+}
+.hero{
+  background: linear-gradient(90deg, rgba(13,110,253,.1), rgba(25,135,84,.1));
+  border: 1px solid rgba(0,0,0,.05);
+}
+/* Custom Bootstrap theme overrides */
+.btn-primary {
+  background-color: #2678b6;
+  border-color: #6f42c1;
+}
+.btn-primary:hover {
+  background-color: #5a32a3;
+  border-color: #502d91;
+}
+
+.navbar-dark.bg-primary {
+  background-color: #375edf !important;
+}
+
+a.btn-dark {
+  background-color: #0d6efd;
+  border-color: #0d6efd;
+}
+a.btn-dark:hover {
+  background-color: #0b5ed7;
+  border-color: #0a58ca;
+}
+.navbar-brand img {
+  max-height: 40px;
+  width: auto;
+}
+
+/* Navbar list item styles */
+.navbar-nav .nav-link {
+  font-size: 1.05rem;       /* Adjust size (default ~1rem) */
+  color: #f8f9fa !important; /* Text color (white-ish) */
+  font-weight: 500;         /* Medium weight for readability */
+  transition: color 0.2s ease-in-out;
+}
+
+.navbar-nav .nav-link:hover {
+  color: #ffc107 !important; /* Change to yellow/gold on hover */
+}
